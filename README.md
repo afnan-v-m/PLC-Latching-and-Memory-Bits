@@ -41,7 +41,7 @@ A self-holding circuit was implemented by connecting an output contact in parall
 *Ref 1: Latching Concepts and Memory Bits*\
 This screenshot shows the implementation of a self-holding output circuit and the use of internal memory variables M0 and M1 to transfer logical states between ladder rungs.
 
-[Latching and Memory Bits](images/01-latching-memory-bits.webp) ([image](images/01-latching-memory-bits.webp))
+([Latching and Memory Bits](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits/blob/main/Screenshot%202026-12-23%20165156.png))
 
 ### 2. Experiment 4 - Selective Output Retention
 
@@ -58,12 +58,12 @@ An internal memory bit was used to maintain the activation state, while an addit
 *Ref 2: Experiment 4 - Problem Statement*\
 This image describes the required output activation and selective retention conditions using a single input contact.
 
-[Experiment 4 Problem Statement](images/02-experiment-4-task.webp) ([image](images/02-experiment-4-task.webp))
+ ([Experiment 4 Problem Statement](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits/blob/main/Screenshot%202026-12-23%20170444.png))
 
 *Ref 3: Experiment 4 - Ladder Logic Implementation*\
 This screenshot shows the implementation of a memory-based latching circuit and three parallel output branches. The simulation displays all three outputs in the TRUE state when the input is active.
 
-[Experiment 4 Ladder Logic](images/03-experiment-4-logic.webp) ([image](images/03-experiment-4-logic.webp))
+([Experiment 4 Ladder Logic](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits/blob/main/Screenshot%202026-12-23%20170519.png))
 
 ### 3. Experiment 5A - Individual Output Latching
 
@@ -80,12 +80,12 @@ A self-holding memory circuit was implemented to retain the activation state. Ad
 *Ref 4: Experiment 5A - Problem Statement*\
 This image describes the required operating conditions for individual output retention after input deactivation.
 
-[Experiment 5A Problem Statement](images/04-experiment-5a-task.webp) ([image](images/04-experiment-5a-task.webp))
+([Experiment 5A Problem Statement](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits/blob/main/Screenshot%202026-12-23%20171028.png))
 
 *Ref 5: Experiment 5A - Ladder Logic Implementation*\
 This screenshot demonstrates the selective output latching circuit. The debugger confirms that the first and second outputs are FALSE while the third output remains TRUE after the input becomes FALSE.
 
-[Experiment 5A Ladder Logic](images/05-experiment-5a-logic.webp) ([image](images/05-experiment-5a-logic.webp))
+([Experiment 5A Ladder Logic](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits/blob/main/Screenshot%202026-12-23%20171039.png))
 
 ### 4. Experiment 5B - Multi-Output Control with Selective Override
 
@@ -103,12 +103,12 @@ Normally Closed contacts associated with the third input were connected to the s
 *Ref 6: Experiment 5B - Problem Statement*\
 This image illustrates the required input combinations and selective output deactivation conditions for the five-output control program.
 
-[Experiment 5B Problem Statement](images/06-experiment-5b-task.webp) ([image](images/06-experiment-5b-task.webp))
+([Experiment 5B Problem Statement](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits/blob/main/Screenshot%202026-12-23%20172505.png))
 
 *Ref 7: Experiment 5B - Ladder Logic Implementation*\
 This screenshot shows the implementation of independent output groups and selective override logic using Normally Open and Normally Closed contacts. The simulation displays the output conditions when all three inputs are active.
 
-[Experiment 5B Ladder Logic](images/07-experiment-5b-logic.webp) ([image](images/07-experiment-5b-logic.webp))
+([Experiment 5B Ladder Logic](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits/blob/main/Screenshot%202026-12-23%20172543.png))
 
 ## Outcome
 
